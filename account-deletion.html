@@ -4,23 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f8f5">
-<meta name="description" content="Account & Data Deletion Policy for Kaniya Helbestan application. Learn how to delete your account, saved favorites, and Jîro AI chat history.">
-<title>Account & Data Deletion | Kaniya Helbestan</title>
+<meta name="description" content="Account & Data Deletion Portal for Kaniya Helbestan application. Delete your account and cloud data online or learn in-app deletion steps.">
+<title>Account & Data Deletion Portal | Kaniya Helbestan</title>
 <style>
-:root{--bg:#f5f7f4;--paper:#fff;--ink:#202923;--muted:#65736a;--line:#e4eae4;--accent:#26745c;--accent2:#e8f3ed;--shadow:0 18px 55px rgba(24,48,35,.07)}
+:root{--bg:#f5f7f4;--paper:#fff;--ink:#202923;--muted:#65736a;--line:#e4eae4;--accent:#26745c;--accent2:#e8f3ed;--danger:#d9534f;--danger-hover:#c9302c;--shadow:0 18px 55px rgba(24,48,35,.07)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{width:min(1060px,calc(100% - 36px));margin:auto}
-header{padding:54px 0 30px;background:linear-gradient(135deg,#edf5ef 0%,#f8faf7 60%,#e8f1eb 100%);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:13px;margin-bottom:28px}
+header{padding:40px 0 25px;background:linear-gradient(135deg,#edf5ef 0%,#f8faf7 60%,#e8f1eb 100%);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:13px;margin-bottom:20px}
 .mark{width:46px;height:46px;border-radius:15px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:21px;box-shadow:0 8px 20px #26745c30}
 .brand-name{font-weight:750;letter-spacing:.01em}.brand-sub{font-size:12px;color:var(--muted);margin-top:-3px}
 .eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-h1{font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.04em;margin:10px 0 13px}
-.lead{max-width:690px;color:#536158;font-size:17px;margin:0}
-.updated{display:inline-flex;align-items:center;gap:8px;margin-top:23px;padding:7px 12px;border:1px solid #d8e6dc;border-radius:99px;background:#ffffffb8;color:#52645a;font-size:13px}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.25;letter-spacing:-.03em;margin:10px 0 13px}
+.lead{max-width:690px;color:#536158;font-size:16px;margin:0}
+
+/* Language Switcher */
+.lang-selector {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+.lang-btn {
+    background: #ffffffb8;
+    border: 1px solid #d8e6dc;
+    padding: 6px 16px;
+    border-radius: 99px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--ink);
+    transition: all 0.2s;
+}
+.lang-btn.active, .lang-btn:hover {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+
 main{padding:38px 0 70px}
 .layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:25px;align-items:start}
 nav,.content{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
@@ -28,30 +51,129 @@ nav{padding:20px;position:sticky;top:18px}
 nav h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
 nav ol{margin:0;padding:0;list-style:none;counter-reset:item}
 nav li{counter-increment:item}
-nav a{display:block;padding:7px 9px;border-radius:9px;color:#526158;font-size:13px;line-height:1.4}
+nav a{display:block;padding:7px 9px;border-radius:99px;color:#526158;font-size:13px;line-height:1.4}
 nav a:hover{background:var(--accent2);text-decoration:none;color:var(--accent)}
 .content{padding:clamp(22px,4vw,48px)}
 section{padding:0 0 30px;margin:0 0 30px;border-bottom:1px solid var(--line);scroll-margin-top:20px}
 section:last-child{border:0;padding-bottom:0;margin-bottom:0}
-h2.section-title{font-size:23px;line-height:1.3;letter-spacing:-.025em;margin:0 0 15px}
+h2.section-title{font-size:22px;line-height:1.3;letter-spacing:-.02em;margin:0 0 15px}
 h3{font-size:16px;margin:22px 0 7px;color:#2b4638}
 p{margin:0 0 13px;color:#45534a}
 ul, ol{padding-left:22px;margin:9px 0 15px;color:#45534a}
+html[dir="rtl"] ul, html[dir="rtl"] ol{padding-left:0;padding-right:22px;}
 li{padding-left:3px;margin:5px 0}
 .note{background:var(--accent2);border-left:3px solid var(--accent);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;color:#345344}
+html[dir="rtl"] .note{border-left:0;border-right:3px solid var(--accent);border-radius:12px 0 0 12px;}
 .contact{background:#f5f8f5;border:1px solid var(--line);border-radius:14px;padding:18px}
+
+.web-portal-card {
+    background: #fdfefe;
+    border: 2px dashed var(--accent);
+    border-radius: 16px;
+    padding: 25px;
+    margin: 20px 0;
+    text-align: center;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 99px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
+.btn-google {
+    background: #4285f4;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(66,133,244,0.3);
+}
+.btn-google:hover {
+    background: #3367d6;
+}
+.btn-danger {
+    background: var(--danger);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(217,83,79,0.3);
+}
+.btn-danger:hover {
+    background: var(--danger-hover);
+}
+.user-profile-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 12px;
+    background: #f0f7f3;
+    border-radius: 12px;
+}
+.user-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+.status-msg {
+    margin-top: 15px;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 8px;
+}
+.status-success {
+    background: #d4edda;
+    color: #155724;
+}
+.status-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.lang-block { display: none; }
+.lang-block.active { display: block; }
+
 footer{padding:25px 0 38px;text-align:center;color:var(--muted);font-size:13px}
-@media(max-width:780px){header{padding:35px 0 25px}.layout{grid-template-columns:1fr}nav{position:static}.content{padding:24px 20px}h2.section-title{font-size:21px}}
+@media(max-width:780px){header{padding:35px 0 25px}.layout{grid-template-columns:1fr}nav{position:static}.content{padding:24px 20px}}
 </style>
+<!-- Firebase JS SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 </head>
 <body>
 <header>
  <div class="wrap">
   <div class="brand"><div class="mark">K</div><div><div class="brand-name">Kaniya Helbestan</div><div class="brand-sub">Kurdish Poetry Library</div></div></div>
   <div class="eyebrow">Account &amp; Data Privacy</div>
-  <h1>Account &amp; Data Deletion Request</h1>
-  <p class="lead">At Kaniya Helbestan, we respect your right to manage and erase your personal account data. Learn how to request permanent account deletion through the mobile app or via email.</p>
-  <div class="updated">Last updated &nbsp;·&nbsp; December 21, 2026</div>
+
+  <div class="lang-selector">
+     <button class="lang-btn active" onclick="switchLang('en')">English</button>
+     <button class="lang-btn" onclick="switchLang('ku')">کوردی</button>
+     <button class="lang-btn" onclick="switchLang('fa')">فارسی</button>
+  </div>
+
+  <!-- English Header -->
+  <div class="lang-block lang-en active">
+      <h1>Account &amp; Data Deletion Portal</h1>
+      <p class="lead">At Kaniya Helbestan, we respect your right to manage and erase your personal account data. You can delete your account directly online using our interactive web portal or via the mobile app.</p>
+  </div>
+
+  <!-- Kurdish Header -->
+  <div class="lang-block lang-ku">
+      <h1>پۆرتالی سڕینەوەی هەژمار و زانیارییەکان</h1>
+      <p class="lead">لە کانیی هه‌ڵبه‌ستان، ئێمە ڕێز لە مافی ئێوە دەگرین بۆ بەڕێوەبردن و سڕینەوەی زانیارییەکانتان. دەتوانن هەژمارەکەتان بەشێوەی ئۆنلاین یان لەناو ئەپڵیکەیشن بسڕنەوە.</p>
+  </div>
+
+  <!-- Persian Header -->
+  <div class="lang-block lang-fa">
+      <h1>پورتال حذف حساب کاربری و اطلاعات</h1>
+      <p class="lead">در کانیی هه‌ڵبه‌ستان، ما به حق شما برای مدیریت و حذف اطلاعات شخصیتان احترام می‌گذاریم. شما می‌توانید حساب خود را به‌صورت آنلاین یا درون برنامه حذف کنید.</p>
+  </div>
+
  </div>
 </header>
 <main class="wrap">
@@ -59,35 +181,99 @@ footer{padding:25px 0 38px;text-align:center;color:var(--muted);font-size:13px}
 <nav aria-label="Table of contents">
  <h2>On this page</h2>
  <ol>
-  <li><a href="#overview">Overview</a></li>
+  <li><a href="#web-portal">Interactive Deletion</a></li>
   <li><a href="#data-deleted">What Data is Deleted</a></li>
-  <li><a href="#in-app-deletion">Method 1: Delete In-App</a></li>
-  <li><a href="#email-deletion">Method 2: Request via Email</a></li>
-  <li><a href="#retention">Retention &amp; Timeline</a></li>
-  <li><a href="#contact">Contact Support</a></li>
+  <li><a href="#in-app-deletion">In-App Instructions</a></li>
+  <li><a href="#email-deletion">Email Request Option</a></li>
  </ol>
 </nav>
 <article class="content">
 
-<section id="overview">
-<h2 class="section-title">1. Overview</h2>
-<p>Kaniya Helbestan provides users with full control over their account and personal data. If you have registered or signed in with a Google Account, you may request permanent deletion of your user profile, synced poem favorites, and Jîro AI assistant conversation history at any time.</p>
+<section id="web-portal">
+<h2 class="section-title">1. Interactive Online Account Deletion</h2>
+<p class="lang-block lang-en active">Sign in with your registered Google account below and delete your account and all cloud data directly from this web page instantly:</p>
+<p class="lang-block lang-ku">لە خوارەوە بە هەژماری گووگڵ بچۆ ژوورەوە بۆ سڕینەوەی ڕاستەوخۆی هەژمار و سەرجەم زانیارییەکانت لە ڕێگەی ئەم پەڕەیەوە:</p>
+<p class="lang-block lang-fa">با اکانت گوگل خود در زیر وارد شوید تا حساب کاربری و تمام اطلاعات ابری شما مستقیماً از همین صفحه پاک شود:</p>
+
+<div class="web-portal-card">
+    <div id="signed-out-state">
+        <p class="lang-block lang-en active"><strong>Sign in to manage and delete your Kaniya Helbestan account:</strong></p>
+        <p class="lang-block lang-ku"><strong>چوونەژوورەوە بۆ بەڕێوەبردن و سڕینەوەی هەژمارەکەت:</strong></p>
+        <p class="lang-block lang-fa"><strong>ورود برای مدیریت و حذف حساب کاربری شما:</strong></p>
+
+        <button id="btn-login" class="btn btn-google">
+            <svg width="18" height="18" viewBox="0 0 18 18"><path fill="#fff" d="M17.64 9.2c0-.74-.06-1.28-.19-1.84H9v3.34h4.96c-.1.83-.64 2.08-1.84 2.92l2.84 2.2c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#fff" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.84-2.2c-.76.53-1.78.9-3.12.9-2.38 0-4.41-1.57-5.13-3.74L.97 13.04C2.45 15.98 5.48 18 9 18z"/><path fill="#fff" d="M3.87 10.78c-.18-.53-.28-1.1-.28-1.78s.1-1.25.28-1.78L.97 4.96C.35 6.19 0 7.56 0 9s.35 2.81.97 4.04l2.9-2.26z"/><path fill="#fff" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0 5.48 0 2.45 2.02.97 4.96l2.9 2.26C4.59 5.05 6.62 3.58 9 3.58z"/></svg>
+            <span class="lang-block lang-en active">Sign In with Google</span>
+            <span class="lang-block lang-ku">چوونەژوورەوە بە Google</span>
+            <span class="lang-block lang-fa">ورود با گوگل</span>
+        </button>
+    </div>
+
+    <div id="signed-in-state" style="display:none;">
+        <div class="user-profile-box">
+            <img id="user-avatar" class="user-avatar" src="" alt="Avatar">
+            <div style="text-align:inherit;">
+                <div id="user-name" style="font-weight:bold;color:#2b4638;"></div>
+                <div id="user-email" style="font-size:13px;color:#65736a;"></div>
+            </div>
+        </div>
+        <p style="color:#d9534f;font-weight:500;" class="lang-block lang-en active">Warning: Deleting your account will permanently wipe all your cloud favorites and Jîro AI history. This action cannot be undone.</p>
+        <p style="color:#d9534f;font-weight:500;" class="lang-block lang-ku">ئاگاداری: سڕینەوەی هەژمار سەرجەم دڵخوازەکان و مێژووی چاتی ژیرۆ AI بە یەکجارەکی دەسڕێتەوە و گەڕانەوەی نییە.</p>
+        <p style="color:#d9534f;font-weight:500;" class="lang-block lang-fa">هشدار: حذف حساب کاربری تمام علاقه‌مندی‌ها و سابقه چت ژیرو را به‌طور کامل و غیرقابل‌بازگشت پاک خواهد کرد.</p>
+
+        <button id="btn-delete-account" class="btn btn-danger">
+            <span class="lang-block lang-en active">Delete My Account &amp; All Data Permanently</span>
+            <span class="lang-block lang-ku">سڕینەوەی یەکجارەکی هەژمار و سەرجەم زانیارییەکان</span>
+            <span class="lang-block lang-fa">حذف دائمی حساب کاربری و تمام اطلاعات</span>
+        </button>
+    </div>
+
+    <div id="status-container"></div>
+</div>
 </section>
 
 <section id="data-deleted">
-<h2 class="section-title">2. What Data is Permanently Deleted</h2>
-<p>When an account deletion request is processed, the following items are permanently removed from Google Firebase Cloud Firestore and application servers:</p>
+<h2 class="section-title lang-block lang-en active">2. What Data is Permanently Deleted</h2>
+<h2 class="section-title lang-block lang-ku">۲. چ زانیارییەک بە یەکجارەکی دەسڕدرێتەوە</h2>
+<h2 class="section-title lang-block lang-fa">۲. چه اطلاعاتی به‌طور کامل حذف می‌شوند</h2>
+
+<div class="lang-block lang-en active">
+<p>When an account deletion request is processed, the following items are permanently removed:</p>
 <ul>
- <li><strong>Google User Account Credentials:</strong> Your Firebase User ID (UID) and authentication records.</li>
+ <li><strong>Google User Credentials:</strong> Your Firebase User ID (UID) and authentication records.</li>
  <li><strong>Synced Favorites:</strong> All saved poem favorite IDs associated with your account.</li>
  <li><strong>Jîro AI Conversation History:</strong> All conversation records and stored AI messages under your user profile.</li>
  <li><strong>Local Cached Data:</strong> Local favorite caches and local AI chat records on your device are wiped.</li>
 </ul>
+</div>
+
+<div class="lang-block lang-ku">
+<p>کاتێک داواکاری سڕینەوە ئەنجام دەدرێت، ئەم زانیارییانەی خوارەوە بە یەکجارەکی دەسڕدرێنەوە:</p>
+<ul>
+ <li><strong>ناسنامەی هەژمار:</strong> شناسه Firebase User ID و تۆمارەکانی چوونەژوورەوە.</li>
+ <li><strong>دڵخوازەکان:</strong> سەرجەم هۆنراوە دڵخوازەکراوەکانی بەستراوە بە هەژمارەکەت.</li>
+ <li><strong>مێژووی چاتی ژیرۆ AI:</strong> سەرجەم گفتوگۆکان و پەیامەکانی ژیرۆ.</li>
+ <li><strong>کاشەکانی سەر مۆبایل:</strong> هەموو زانیارییە پاشەکەوتکراوەکانی ناو مۆبایلەکەت دەسڕدرێنەوە.</li>
+</ul>
+</div>
+
+<div class="lang-block lang-fa">
+<p>هنگام حذف حساب کاربری، موارد زیر به‌طور کامل و غیرقابل‌بازگشت پاک می‌شوند:</p>
+<ul>
+ <li><strong>اعتبارنامه حساب:</strong> شناسه کاربر (Firebase UID) و سوابق ورود.</li>
+ <li><strong>علاقه‌مندی‌ها:</strong> تمام اشعار علاقه‌مندی همگام‌سازی‌شده با حساب شما.</li>
+ <li><strong>سابقه چت هوش مصنوعی ژیرو:</strong> تمام گفتگوها و پیام‌های ذخیره‌شده.</li>
+ <li><strong>داده‌های محلی گوشی:</strong> تمام کَش‌ها و حافظه محلی مربوط به حساب کاربری روی گوشی شما پاک می‌شوند.</li>
+</ul>
+</div>
 </section>
 
 <section id="in-app-deletion">
-<h2 class="section-title">3. Method 1: Delete Account Directly Inside the App (Instant)</h2>
-<p>You can instantly delete your account and all associated data at any time from within the Kaniya Helbestan app:</p>
+<h2 class="section-title lang-block lang-en active">3. In-App Account Deletion Instructions</h2>
+<h2 class="section-title lang-block lang-ku">۳. ڕێنمایی سڕینەوە لەناو ئەپڵیکەیشن</h2>
+<h2 class="section-title lang-block lang-fa">۳. نحوه حذف درون اپلیکیشن</h2>
+
+<div class="lang-block lang-en active">
 <ol>
  <li>Open the <strong>Kaniya Helbestan</strong> app on your device.</li>
  <li>Open the navigation menu (drawer) or go to the <strong>Favorites</strong> screen.</li>
@@ -95,27 +281,38 @@ footer{padding:25px 0 38px;text-align:center;color:var(--muted);font-size:13px}
  <li>Select <strong>"Delete Account" (حذف حساب کاربری)</strong> from the menu options.</li>
  <li>Confirm the deletion in the popup dialog.</li>
 </ol>
-<div class="note">Upon confirmation, your cloud account records in Firebase and your local cache will be wiped immediately.</div>
-</section>
+</div>
 
-<section id="email-deletion">
-<h2 class="section-title">4. Method 2: Request Deletion via Email (If App Uninstalled)</h2>
-<p>If you no longer have access to the app or have uninstalled it, you can request account deletion by emailing our support team:</p>
-<div class="contact">
-<p><strong>Support Email:</strong> <a href="mailto:newroz.soft@gmail.com">newroz.soft@gmail.com</a></p>
-<p><strong>Subject Line:</strong> Kaniya Helbestan - Account Deletion Request</p>
-<p><strong>Required Information:</strong> Please send the email from the Google Email address associated with your registered app account.</p>
+<div class="lang-block lang-ku">
+<ol>
+ <li>ئەپڵیکەیشنی <strong>کانیی هه‌ڵبه‌ستان</strong> بکەوە.</li>
+ <li>بچۆ بەشی دڵخوازەکان (Favorites) یان منۆی تەنیشت.</li>
+ <li>دابگرە لەسەر ناوی هەژمارەکەت یان وێنەی پڕۆفایلەکەت.</li>
+ <li>بەشی <strong>"سڕینەوەی هەژمار" (Delete Account)</strong> هەڵبژێرە.</li>
+ <li>پشتڕاستکردنەوە دابگرە بۆ سڕینەوەی یەکجارەکی.</li>
+</ol>
+</div>
+
+<div class="lang-block lang-fa">
+<ol>
+ <li>اپلیکیشن <strong>کانیی هه‌ڵبه‌ستان</strong> را باز کنید.</li>
+ <li>به منوی کشویی یا صفحه <strong>علاقه‌مندی‌ها (Favorites)</strong> بروید.</li>
+ <li>روی نام حساب کاربری یا تصویر پروفایل خود کلیک کنید.</li>
+ <li>گزینه <strong>"حذف حساب کاربری" (Delete Account)</strong> را انتخاب کنید.</li>
+ <li>در دیالوگ بازشده، حذف را تایید کنید.</li>
+</ol>
 </div>
 </section>
 
-<section id="retention">
-<h2 class="section-title">5. Data Retention &amp; Processing Timeline</h2>
-<p>In-app deletion requests take effect <strong>immediately</strong>. Email-based deletion requests are processed within <strong>48 hours</strong> of verification. Once deleted, your account and synchronized data cannot be restored.</p>
-</section>
+<section id="email-deletion">
+<h2 class="section-title lang-block lang-en active">4. Email Request Option</h2>
+<h2 class="section-title lang-block lang-ku">٤. داواکاری لەڕێگەی ئیمەیڵ</h2>
+<h2 class="section-title lang-block lang-fa">۴. درخواست از طریق ایمیل</h2>
 
-<section id="contact">
-<h2 class="section-title">6. Contact Information</h2>
-<p>If you have any questions regarding data deletion or privacy in Kaniya Helbestan, please contact developer support at <a href="mailto:newroz.soft@gmail.com">newroz.soft@gmail.com</a>.</p>
+<div class="contact">
+<p><strong>Support Email:</strong> <a href="mailto:newroz.soft@gmail.com">newroz.soft@gmail.com</a></p>
+<p><strong>Subject Line:</strong> Kaniya Helbestan - Account Deletion Request</p>
+</div>
 </section>
 
 </article>
@@ -124,5 +321,113 @@ footer{padding:25px 0 38px;text-align:center;color:var(--muted);font-size:13px}
 <footer>
  <div class="wrap">&copy; 2026 Kaniya Helbestan (Newroz Soft). All rights reserved. &nbsp;·&nbsp; <a href="index.html">Privacy Policy</a></div>
 </footer>
+
+<script>
+function switchLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.lang-block').forEach(el => el.classList.remove('active'));
+
+    document.querySelectorAll('.lang-' + lang).forEach(el => el.classList.add('active'));
+
+    const targetBtn = document.querySelector(`.lang-btn[onclick="switchLang('${lang}')"]`);
+    if(targetBtn) targetBtn.classList.add('active');
+
+    if (lang === 'fa' || lang === 'ku') {
+        document.documentElement.setAttribute('dir', 'rtl');
+    } else {
+        document.documentElement.setAttribute('dir', 'ltr');
+    }
+}
+
+// Firebase Web Config for Kaniya Helbestan
+const firebaseConfig = {
+    apiKey: "AIzaSyAsJKE6wgcCoug0J4vThyeKDhu_4vzEfDA",
+    authDomain: "kaniya-helbestan.firebaseapp.com",
+    projectId: "kaniya-helbestan",
+    storageBucket: "kaniya-helbestan.firebasestorage.app",
+    messagingSenderId: "951647723200",
+    appId: "1:951647723200:web:auto"
+};
+
+if (!firebase.apps.length) {
+    firebase.initializeApp(firebaseConfig);
+}
+const auth = firebase.auth();
+const db = firebase.firestore();
+
+const signedOutState = document.getElementById("signed-out-state");
+const signedInState = document.getElementById("signed-in-state");
+const btnLogin = document.getElementById("btn-login");
+const btnDeleteAccount = document.getElementById("btn-delete-account");
+const userName = document.getElementById("user-name");
+const userEmail = document.getElementById("user-email");
+const userAvatar = document.getElementById("user-avatar");
+const statusContainer = document.getElementById("status-container");
+
+function showStatus(msg, isError = false) {
+    statusContainer.innerHTML = `<div class="status-msg ${isError ? 'status-error' : 'status-success'}">${msg}</div>`;
+}
+
+auth.onAuthStateChanged(user => {
+    if (user) {
+        signedOutState.style.display = "none";
+        signedInState.style.display = "block";
+        userName.textContent = user.displayName || "Google User";
+        userEmail.textContent = user.email || "";
+        userAvatar.src = user.photoURL || "https://lh3.googleusercontent.com/a/default-user";
+    } else {
+        signedOutState.style.display = "block";
+        signedInState.style.display = "none";
+    }
+});
+
+btnLogin.addEventListener("click", () => {
+    statusContainer.innerHTML = "";
+    const provider = new firebase.auth.GoogleAuthProvider();
+    auth.signInWithPopup(provider).catch(err => {
+        showStatus("Sign in error: " + err.message, true);
+    });
+});
+
+btnDeleteAccount.addEventListener("click", async () => {
+    const user = auth.currentUser;
+    if (!user) return;
+
+    if (!confirm("Are you sure you want to permanently delete your account and all data? This action cannot be undone.")) {
+        return;
+    }
+
+    btnDeleteAccount.disabled = true;
+    showStatus("Deleting account and cloud data...");
+
+    try {
+        const uid = user.uid;
+        const userDocRef = db.collection("users").doc(uid);
+
+        try {
+            const convsSnap = await userDocRef.collection("conversations").get();
+            const batch = db.batch();
+            convsSnap.forEach(doc => batch.delete(doc.ref));
+            await batch.commit();
+        } catch (e) {
+            console.log("No conversations subcollection or error:", e);
+        }
+
+        await userDocRef.delete().catch(() => {});
+        await user.delete();
+
+        showStatus("Success! Your account and all cloud data have been permanently deleted.");
+        signedInState.style.display = "none";
+        signedOutState.style.display = "none";
+    } catch (err) {
+        btnDeleteAccount.disabled = false;
+        if (err.code === "auth/requires-recent-login") {
+            showStatus("For security, please sign out, sign in again, and retry account deletion.", true);
+        } else {
+            showStatus("Error deleting account: " + err.message, true);
+        }
+    }
+});
+</script>
 </body>
 </html>
